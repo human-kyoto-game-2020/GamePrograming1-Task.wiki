@@ -2,4 +2,4 @@
 
 |名前|提出先|
 |:--------|:--------------------------------------------------------------|
-|佐藤(講師)|[提出先](https://github.com/naomichi-sato/First-Semester-Task-Kyoto)|
+|PG森|[提出先](https://github.com/ha-k-pg-mori/Fiast-Semester-Task)|
