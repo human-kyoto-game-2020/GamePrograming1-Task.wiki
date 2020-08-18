@@ -3,3 +3,4 @@
 |名前|提出先|
 |:--------|:--------------------------------------------------------------|
 |PG森|[提出先](https://github.com/ha-k-pg-mori/Fiast-Semester-Task)|
+|PG早川|[提出先](https://github.com/ha-k-pg-hayakawa/First-Semester-Task)|
