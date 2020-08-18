@@ -1,1 +1,0 @@
-|PG並木|[提出先]https://github.com/ha-k-pg-namiki/First-Semester-Task.git|
