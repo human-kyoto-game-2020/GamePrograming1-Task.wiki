@@ -5,4 +5,4 @@
 |佐藤(講師)|[提出先](https://github.com/naomichi-sato/First-Semester-Task-Kyoto)|
 |PG森|[提出先](https://github.com/ha-k-pg-mori/Fiast-Semester-Task)|
 |PG齋藤|[提出先](https://github.com/ha-k-pg-saito/First-Semester-Task)|
-|PG並木|[提出先]https://github.com/ha-k-pg-namiki/First-Semester-Task.git|
+|PG並木|[提出先](https://github.com/ha-k-pg-namiki/First-Semester-Task.git)|
