@@ -6,3 +6,4 @@
 |PG森|[提出先](https://github.com/ha-k-pg-mori/Fiast-Semester-Task)|
 |PG齋藤|[提出先](https://github.com/ha-k-pg-saito/First-Semester-Task)|
 |PG並木|[提出先](https://github.com/ha-k-pg-namiki/First-Semester-Task.git)|
+|PG辻川|[提出先](https://github.com/ha-k-pg-tsujikawa/First-Semester-Task)|
