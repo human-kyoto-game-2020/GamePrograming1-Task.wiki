@@ -10,3 +10,4 @@
 |PG山崎|[提出先](https://github.com/ha-k-pg-yamazaki/First-Semester-Task)|
 |PG佐藤|[提出先](https://github.com/ha-k-pg-satou/First-Semester-Task)|
 |PG早川|[提出先](https://github.com/ha-k-pg-hayakawa/First-Semester-Task)|
+|PG高須|[提出先](https://github.com/ha-k-pg-takasu/First-Semester-Task)|
