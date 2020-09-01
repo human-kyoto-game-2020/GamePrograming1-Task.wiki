@@ -8,3 +8,4 @@
 |PG並木|[提出先](https://github.com/ha-k-pg-namiki/First-Semester-Task.git)|
 |PG辻川|[提出先](https://github.com/ha-k-pg-tsujikawa/First-Semester-Task)|
 |PG山崎|[提出先](https://github.com/ha-k-pg-yamazaki/First-Semester-Task)|
+|PG佐藤|[提出先](https://github.com/ha-k-pg-satou/First-Semester-Task)|
