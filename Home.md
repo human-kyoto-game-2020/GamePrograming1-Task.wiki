@@ -13,3 +13,4 @@
 |PG高須|[提出先](https://github.com/ha-k-pg-takasu/First-Semester-Task)|
 |PG岡田|[提出先](https://github.com/ha-k-pg-okada/First-Semester-Task.git)|
 |PG内町|[提出先](https://github.com/ha-k-pg-utimachi/First-Semester-Task-kyoto)|
+|PG櫻井|[提出先](https://github.com/ha-k-pg-Skri/First-Semester-Task)|
